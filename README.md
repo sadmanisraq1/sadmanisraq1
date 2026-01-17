@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hi, I'm Sadman Ishraq
 
-<!--
-**sadmanisraq1/sadmanisraq1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Beginner Web Developer | 💻 Tech Enthusiast | 🌱 Learning Everyday
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+
+* 🔭 Currently learning **Web Development**
+* 🌱 Exploring **HTML, CSS, JavaScript, React, PHP, Laravel**
+* 💡 Interested in **Full-Stack Development**
+* 🎯 Goal: Become a skilled **Software Engineer**
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** HTML, CSS, JavaScript, React
+* **Backend:** PHP, Laravel
+* **Database:** MySQL
+* **Tools:** Git, GitHub, VS Code
+
+---
+
+## 📂 Projects
+
+🔹 **Sadman**
+
+> My learning and practice repository
+
+* Clean structure
+* Apache License 2.0
+
+*(More projects coming soon 🚧)*
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sadmanisraq1\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+* GitHub: [@sadmanisraq1](https://github.com/sadmanisraq1)
+
+---
+
+⭐ *Thanks for visiting my profile!*
+Feel free to explore my repositories 😊
